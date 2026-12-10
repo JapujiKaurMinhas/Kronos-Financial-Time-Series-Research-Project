@@ -1,0 +1,64 @@
+{
+  "phase": "Phase 6 frozen final-test evaluation",
+  "status": "completed",
+  "dataset_rows": 93912,
+  "development_boundary": 75128,
+  "final_test_indices": [
+    75129,
+    75248
+  ],
+  "final_test_observations": 120,
+  "configuration": {
+    "lookback": 646,
+    "prediction_length": 120,
+    "temperature": 1.0534985385235998,
+    "top_p": 0.9,
+    "top_k": 0,
+    "sample_count": 1,
+    "model": "NeoQuasar/Kronos-mini",
+    "tokenizer": "NeoQuasar/Kronos-Tokenizer-2k",
+    "device": "cpu",
+    "history_indices": [
+      74483,
+      75128
+    ],
+    "target_indices": [
+      75129,
+      75248
+    ]
+  },
+  "ml_model": "Ridge alpha=100",
+  "development_validation": {
+    "kronos_mae": 2.1782148058471678,
+    "hybrid_mae": 2.0765757968920338,
+    "mae_improvement_percent": 4.66616096274324
+  },
+  "frozen_final_test": {
+    "kronos": {
+      "mae": 0.7999157109781901,
+      "rmse": 1.0188093537847391,
+      "mape_percent": 1.1033250764550577,
+      "directional_accuracy": 0.39166666666666666
+    },
+    "hybrid": {
+      "mae": 2.451845440990631,
+      "rmse": 3.0394462829106907,
+      "mape_percent": 3.38285406158563,
+      "directional_accuracy": 0.4083333333333333
+    },
+    "improvements": {
+      "mae": -1.6519297300124411,
+      "rmse": -2.020636929125952,
+      "mape_percentage_points": -2.2795289851305722,
+      "directional_accuracy_percentage_points": 1.6666666666666663,
+      "mae_percent": -206.51297472234316,
+      "rmse_percent": -198.3331740741836,
+      "mape_percent": -206.60538165729122
+    },
+    "directional_accuracy_definition": "mean(sign(actual_close[t] - actual_close[t-1]) == sign(predicted_close[t] - actual_close[t-1]))"
+  },
+  "final_test_interpretation": "worsened",
+  "generalization_statement": "ML did not improve final-test MAE relative to Kronos.",
+  "kronos_runtime_seconds": 8.103456699987873,
+  "leakage_audit_result": "passed"
+}

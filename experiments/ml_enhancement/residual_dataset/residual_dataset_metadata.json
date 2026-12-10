@@ -1,0 +1,363 @@
+{
+  "model": "NeoQuasar/Kronos-mini",
+  "tokenizer": "NeoQuasar/Kronos-Tokenizer-2k",
+  "device": "cpu",
+  "random_seed": 42,
+  "lookback": 646,
+  "horizon": 120,
+  "temperature": 1.0534985385235998,
+  "top_p": 0.9,
+  "top_k": 0,
+  "sample_count": 1,
+  "forecast_origin_spacing": 3600,
+  "forecast_origins": [
+    6600,
+    10200,
+    13800,
+    17400,
+    21000,
+    24600,
+    28200,
+    31800,
+    35400,
+    39000,
+    42600,
+    46200,
+    49800,
+    53400,
+    57000,
+    60600,
+    64200,
+    67800,
+    71400,
+    75000
+  ],
+  "development_last_index": 75128,
+  "final_test_start_index": 75129,
+  "feature_audit": [
+    {
+      "feature": "close",
+      "source": "last historical close",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "open",
+      "source": "last historical open",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "high",
+      "source": "last historical high",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "low",
+      "source": "last historical low",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "return_1",
+      "source": "historical close percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 1,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "return_3",
+      "source": "historical close percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 3,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "return_5",
+      "source": "historical close percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 5,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "return_10",
+      "source": "historical close percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 10,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "return_20",
+      "source": "historical close percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 20,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "volatility_5",
+      "source": "historical close-return rolling std",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 5,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "volatility_10",
+      "source": "historical close-return rolling std",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 10,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "volatility_20",
+      "source": "historical close-return rolling std",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 20,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "high_low_range",
+      "source": "last historical high minus low",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "open_close_range",
+      "source": "last historical close minus open",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "sma_5",
+      "source": "historical close rolling mean",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 5,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "sma_10",
+      "source": "historical close rolling mean",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 10,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "sma_20",
+      "source": "historical close rolling mean",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 20,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "ema_5",
+      "source": "historical close exponential mean",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 5,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "ema_10",
+      "source": "historical close exponential mean",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 10,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "price_to_sma_20",
+      "source": "last historical close divided by historical SMA",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 20,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "volume_change",
+      "source": "historical volume percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 1,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "volume_sma_10",
+      "source": "historical volume rolling mean",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 10,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "volume_ratio",
+      "source": "last historical volume divided by historical volume SMA",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 10,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "amount",
+      "source": "last historical amount",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "amount_change",
+      "source": "historical amount percent change",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": 1,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "minute",
+      "source": "known target calendar timestamp",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "hour",
+      "source": "known target calendar timestamp",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "weekday",
+      "source": "known target calendar timestamp",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "kronos_predicted_close",
+      "source": "Kronos forecast made at origin",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "kronos_predicted_return",
+      "source": "Kronos forecast made at origin",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "forecast_horizon_step",
+      "source": "forecast position",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    },
+    {
+      "feature": "forecast_progress",
+      "source": "forecast position divided by fixed horizon",
+      "available_at_forecast_origin": true,
+      "uses_future_information": false,
+      "rolling_window": null,
+      "shift_required": false,
+      "verified": true
+    }
+  ],
+  "feature_names": [
+    "close",
+    "open",
+    "high",
+    "low",
+    "return_1",
+    "return_3",
+    "return_5",
+    "return_10",
+    "return_20",
+    "volatility_5",
+    "volatility_10",
+    "volatility_20",
+    "high_low_range",
+    "open_close_range",
+    "sma_5",
+    "sma_10",
+    "sma_20",
+    "ema_5",
+    "ema_10",
+    "price_to_sma_20",
+    "volume_change",
+    "volume_sma_10",
+    "volume_ratio",
+    "amount",
+    "amount_change",
+    "minute",
+    "hour",
+    "weekday",
+    "kronos_predicted_close",
+    "kronos_predicted_return",
+    "forecast_horizon_step",
+    "forecast_progress"
+  ],
+  "residual_target": "close_residual = actual_close - kronos_predicted_close",
+  "zero_denominator_percent_change": "0.0 (including amount_change; no epsilon is used)"
+}

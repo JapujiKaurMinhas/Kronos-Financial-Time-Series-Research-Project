@@ -1,0 +1,10 @@
+{
+  "phase": "Phase 3 residual dataset generation",
+  "status": "failed_before_artifact_write",
+  "forecast_origins_completed": 20,
+  "ml_training_started": false,
+  "final_test_used": false,
+  "error": "Residual dataset finite-value assertion failed.",
+  "diagnosis": "amount_change used pandas pct_change on consecutive zero amount values, which yields NaN for the undefined 0/0 ratio.",
+  "resolution": "The causal feature implementation now maps a zero-denominator percent change to 0.0 and retains no target or final-test information. A new generation attempt will be recorded separately."
+}

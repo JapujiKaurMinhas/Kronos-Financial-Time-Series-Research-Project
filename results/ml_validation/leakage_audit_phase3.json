@@ -1,0 +1,13 @@
+{
+  "phase": "phase3_residual_dataset_generation",
+  "final_test_rows_used": 0,
+  "final_test_timestamps_used": 0,
+  "future_target_information_used_in_features": 0,
+  "random_shuffling": false,
+  "feature_calculations_causal": true,
+  "ga_rerun": false,
+  "ml_training": false,
+  "max_target_index": 75120,
+  "final_test_start_index": 75129,
+  "passed": true
+}

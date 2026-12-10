@@ -1,0 +1,15 @@
+# Exact Kronos repository runtime requirements, plus packages imported by the
+# original notebooks for validation, plotting, and runtime reporting.
+numpy
+pandas==2.2.2
+torch>=2.0.0
+einops==0.8.1
+huggingface_hub==0.33.1
+matplotlib==3.9.3
+tqdm==4.67.1
+safetensors==0.6.2
+scikit-learn
+Pillow
+psutil
+pytest
+streamlit==1.63.0

@@ -1,0 +1,29 @@
+{
+  "phase": "Phase 2B — Kronos and tokenizer environment verification",
+  "python": "3.10.11",
+  "pytorch": "2.14.0+cpu",
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu": null,
+  "kronos_source": "https://github.com/shiyu-coder/Kronos.git",
+  "kronos_commit": "67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+  "kronos_source_clean": true,
+  "tokenizer": "NeoQuasar/Kronos-Tokenizer-2k",
+  "model": "NeoQuasar/Kronos-mini",
+  "tokenizer_loaded": true,
+  "model_loaded": true,
+  "predictor_loaded": true,
+  "predictor_configuration": {
+    "max_context": 512,
+    "clip": 5,
+    "price_cols": ["open", "high", "low", "close"]
+  },
+  "model_parameter_count": 4108032,
+  "timestamp_series_verified": true,
+  "dt_operations_verified": true,
+  "dataset_shape_verified": [93912, 7],
+  "final_test_used": false,
+  "forecast_run": false,
+  "final_metrics_calculated": false,
+  "credentials_recorded": false
+}

@@ -1,0 +1,15 @@
+{
+  "final_test_rows_used": 0,
+  "final_test_features_used": 0,
+  "final_test_targets_used": 0,
+  "GA_rerun": false,
+  "random_shuffle": false,
+  "chronological_validation": true,
+  "future_features": false,
+  "original_csv_modified": false,
+  "phase3_dataset_modified": false,
+  "phase4_model_modified": false,
+  "saved_model_loaded_successfully": true,
+  "saved_full_development_refit_not_used_for_validation_predictions": true,
+  "passed": true
+}

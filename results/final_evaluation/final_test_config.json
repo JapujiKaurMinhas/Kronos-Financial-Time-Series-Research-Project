@@ -1,0 +1,19 @@
+{
+  "lookback": 646,
+  "prediction_length": 120,
+  "temperature": 1.0534985385235998,
+  "top_p": 0.9,
+  "top_k": 0,
+  "sample_count": 1,
+  "model": "NeoQuasar/Kronos-mini",
+  "tokenizer": "NeoQuasar/Kronos-Tokenizer-2k",
+  "device": "cpu",
+  "history_indices": [
+    74483,
+    75128
+  ],
+  "target_indices": [
+    75129,
+    75248
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "validation_rows": 480,
+  "validation_start_timestamp": "2023-11-15T14:10:00",
+  "validation_end_timestamp": "2024-07-22T14:05:00",
+  "feature_count": 32,
+  "model": "Ridge",
+  "alpha": 100,
+  "directional_accuracy_definition": "mean(sign(actual_close[t] - actual_close[t-1]) == sign(predicted_close[t] - actual_close[t-1]))",
+  "kronos": {
+    "mae": 2.1782148058471678,
+    "rmse": 3.4808710269839547,
+    "directional_accuracy": 0.39166666666666666
+  },
+  "hybrid": {
+    "mae": 2.0765757968920338,
+    "rmse": 3.1757998432327446,
+    "directional_accuracy": 0.3854166666666667
+  },
+  "improvement": {
+    "mae": 0.101639008955134,
+    "rmse": 0.3050711837512101,
+    "directional_accuracy": -0.006249999999999978,
+    "mae_percent": 4.66616096274324,
+    "rmse_percent": 8.764219684851206
+  },
+  "sanity_checks": {
+    "maximum_absolute_reconstruction_error": 0.0,
+    "nan_count": 0,
+    "infinite_count": 0,
+    "duplicate_timestamps": 0,
+    "chronological_order": true
+  }
+}

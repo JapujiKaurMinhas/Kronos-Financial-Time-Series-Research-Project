@@ -1,0 +1,20 @@
+{
+  "residual_model_validation_metrics": {
+    "mae": 2.0765757968920338,
+    "rmse": 3.1757998432327446,
+    "r2": 0.16678491889283054
+  },
+  "kronos_validation_metrics": {
+    "mae": 2.1782148058471678,
+    "rmse": 3.4808710269839547,
+    "r2": -0.33388842753195136
+  },
+  "enhanced_validation_metrics": {
+    "mae": 2.0765757968920338,
+    "rmse": 3.1757998432327446,
+    "r2": -0.11032440657484277
+  },
+  "mae_improvement": 0.101639008955134,
+  "mae_improvement_percent": 4.66616096274324,
+  "mape_note": "MAPE is omitted for residual targets because zero and near-zero residuals make it misleading."
+}

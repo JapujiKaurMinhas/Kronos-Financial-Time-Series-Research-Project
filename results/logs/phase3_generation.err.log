@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\Projects\Kronos-MTech\src\generate_residual_dataset.py", line 230, in <module>
+    output_report = generate_residual_dataset()
+  File "D:\Projects\Kronos-MTech\src\generate_residual_dataset.py", line 184, in generate_residual_dataset
+    assert residual_dataset[FEATURE_NAMES + ["actual_close", "close_residual"]].notna().all().all()
+AssertionError

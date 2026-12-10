@@ -1,0 +1,21 @@
+{
+  "artifact_label": "development_smoke_test",
+  "device": "cpu",
+  "lookback": 646,
+  "prediction_length": 120,
+  "temperature": 1.0534985385235998,
+  "top_p": 0.9,
+  "top_k": 0,
+  "sample_count": 1,
+  "model": "NeoQuasar/Kronos-mini",
+  "tokenizer": "NeoQuasar/Kronos-Tokenizer-2k",
+  "history_indices": [
+    69354,
+    69999
+  ],
+  "target_indices": [
+    70000,
+    70119
+  ],
+  "final_test_start_index": 75129
+}

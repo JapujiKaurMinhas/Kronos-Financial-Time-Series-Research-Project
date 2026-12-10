@@ -1,0 +1,110 @@
+{
+  "dataset_safety_report": {
+    "file_exists": true,
+    "dataset_rows": 2400,
+    "feature_count": 32,
+    "target_present": true,
+    "nan_count": 0,
+    "infinite_count": 0,
+    "chronological_ordering": true,
+    "max_target_index": 75120,
+    "final_test_start_index": 75129,
+    "final_test_rows_used": 0
+  },
+  "split": {
+    "training_rows": 1920,
+    "validation_rows": 480,
+    "training_start_timestamp": "2020-04-24T14:10:00",
+    "training_end_timestamp": "2023-08-28T15:35:00",
+    "validation_start_timestamp": "2023-11-15T14:10:00",
+    "validation_end_timestamp": "2024-07-22T14:05:00"
+  },
+  "models_evaluated": 39,
+  "best_model": "Ridge",
+  "best_hyperparameters": {
+    "alpha": 100
+  },
+  "best_validation_metrics": {
+    "mae": 2.0765757968920338,
+    "rmse": 3.1757998432327446,
+    "r2": 0.16678491889283054
+  },
+  "validation_results": {
+    "residual_model_validation_metrics": {
+      "mae": 2.0765757968920338,
+      "rmse": 3.1757998432327446,
+      "r2": 0.16678491889283054
+    },
+    "kronos_validation_metrics": {
+      "mae": 2.1782148058471678,
+      "rmse": 3.4808710269839547,
+      "r2": -0.33388842753195136
+    },
+    "enhanced_validation_metrics": {
+      "mae": 2.0765757968920338,
+      "rmse": 3.1757998432327446,
+      "r2": -0.11032440657484277
+    },
+    "mae_improvement": 0.101639008955134,
+    "mae_improvement_percent": 4.66616096274324,
+    "mape_note": "MAPE is omitted for residual targets because zero and near-zero residuals make it misleading."
+  },
+  "top_feature_importance": [
+    {
+      "feature": "open_close_range",
+      "importance": 4.28073251172072,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "high_low_range",
+      "importance": 3.3442736977482777,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "volatility_10",
+      "importance": 1.6525647535432135,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "kronos_predicted_close",
+      "importance": 1.0291259553575687,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "return_5",
+      "importance": 1.0045216023408716,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "volatility_5",
+      "importance": 0.8397862438008972,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "forecast_horizon_step",
+      "importance": 0.7127444989963635,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "forecast_progress",
+      "importance": 0.7127444989963572,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "volume_sma_10",
+      "importance": 0.6425845251472774,
+      "method": "absolute standardized Ridge coefficient"
+    },
+    {
+      "feature": "volatility_20",
+      "importance": 0.5712928580160804,
+      "method": "absolute standardized Ridge coefficient"
+    }
+  ],
+  "candidate_training_seconds": 33.832805699901655,
+  "full_development_refit_seconds": 0.019501399947330356,
+  "leakage_audit_result": "passed",
+  "final_test_rows_used": 0,
+  "ga_rerun": false,
+  "ml_training_on_final_test": false
+}

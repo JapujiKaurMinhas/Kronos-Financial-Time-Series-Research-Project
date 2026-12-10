@@ -1,0 +1,10 @@
+{
+  "final_test_rows_used": 0,
+  "final_test_features_used": 0,
+  "random_shuffle": false,
+  "chronological_split": true,
+  "future_features": false,
+  "GA_rerun": false,
+  "original_csv_modified": false,
+  "passed": true
+}
